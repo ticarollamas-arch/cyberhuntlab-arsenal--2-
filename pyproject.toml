@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyberhuntlab-arsenal"
+version = "0.1.0"
+description = "Ferramentas de recon e auditoria para bug bounty autorizado"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+chl = "chl.cli:main"
+
+[tool.setuptools]
+packages = ["chl", "chl.tools"]

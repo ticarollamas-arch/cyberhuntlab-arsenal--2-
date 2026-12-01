@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <rect x="8" y="8" width="1184" height="384" rx="20" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <rect x="8" y="8" width="10" height="384" rx="5" fill="url(#g)"/>
+  <text x="70" y="180" font-family="monospace" font-size="34" fill="#94A3B8" letter-spacing="6">CYBERHUNTLAB</text>
+  <text x="66" y="242" font-family="monospace" font-weight="bold" font-size="84" fill="url(#g)">cookies</text>
+  <text x="70" y="350" font-family="monospace" font-size="26" fill="#E6EDF7">Analisa flags de cookie (Secure, HttpOnly, SameSite, prefixos)</text>
+  <circle cx="1130" cy="70" r="26" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <circle cx="1130" cy="70" r="8" fill="#8B5CF6"/>
+</svg>

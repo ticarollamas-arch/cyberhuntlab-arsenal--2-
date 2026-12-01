@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.egg-info/
+scope.txt
+*.json
+relatorio.md
