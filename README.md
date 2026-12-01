@@ -31,8 +31,8 @@ Use apenas em sistemas para os quais você tem **autorização por escrito**.
 ## Instalação
 
 ```bash
-git clone https://github.com/ticarollamas-arch/<repo>.git
-cd <repo>
+git clone https://github.com/ticarollamas-arch/cyberhuntlab-arsenal--2-.git
+cd cyberhuntlab-arsenal--2-
 python3 chl.py            # lista as ferramentas
 ```
 
